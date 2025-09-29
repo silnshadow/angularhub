@@ -1,0 +1,17 @@
+.stock-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.stock-item {
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 4px;
+  transition: background 0.2s;
+  margin-bottom: 4px;
+}
+
+.stock-item:hover, .stock-item:focus {
+  background: #e0e7ff;
+  outline: none;
+}

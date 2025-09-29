@@ -1,0 +1,13 @@
+<div>Stock Prices</div>
+<div class="stock-list">
+  <ul>
+    <li *ngFor="let stock of stockPrices" 
+        class="stock-item" 
+        (click)="onStockClick(stock)" 
+        tabindex="0">
+      <span>{{ stock.stockName }}</span> - 
+      <span>{{ stock.stockPrice }}</span> 
+      <span>(Issued on: {{ stock.stockIssueDate | date:'shortDate' }})</span>
+    </li>
+  </ul>
+</div>

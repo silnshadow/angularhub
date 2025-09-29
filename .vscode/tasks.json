@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Angular Frontend",
+      "type": "shell",
+      "command": "cd frontend && ng serve",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Start ASP.NET Core Backend",
+      "type": "shell",
+      "command": "cd backend && dotnet run",
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}
